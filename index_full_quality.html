@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مسرحية كفر الغلابة</title>
+  <style>
+    body {
+      font-family: 'Tahoma', sans-serif;
+      background-color: #fdf3e6;
+      margin: 0;
+      padding: 0;
+      direction: rtl;
+      color: #3e2723;
+    }
+    header {
+      background: linear-gradient(135deg, #d35400, #8e2800);
+      color: white;
+      padding: 25px 15px 40px 15px;
+      text-align: center;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+    /* العنوان المتحرك */
+    .main-title {
+      font-size: 3rem;
+      font-weight: bold;
+      color: #ffd180;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+      animation: slideLeftRight 3s ease-in-out infinite;
+    }
+    @keyframes slideLeftRight {
+      0% { transform: translateX(0); }
+      25% { transform: translateX(15px); }
+      50% { transform: translateX(0); }
+      75% { transform: translateX(-15px); }
+      100% { transform: translateX(0); }
+    }
+    header p {
+      font-size: 1.1rem;
+      margin-top: 8px;
+    }
+    .container {
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+    .gallery img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+    }
+    .ticket-info {
+      background-color: #fff8f0;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      border: 2px solid #f0d8b6;
+    }
+    .ticket-info h2 {
+      color: #bf360c;
+      margin-bottom: 20px;
+      font-size: 1.6rem;
+    }
+    .ticket-info p {
+      margin: 8px 0;
+      font-size: 1rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      margin: 10px 6px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 0.95rem;
+      transition: all 0.3s ease;
+      color: white;
+    }
+    .btn-whatsapp {
+      background-color: #25D366;
+    }
+    .btn-whatsapp:hover {
+      background-color: #1ebe5d;
+      transform: translateY(-3px);
+    }
+    .btn-facebook {
+      background-color: #1877F2;
+    }
+    .btn-facebook:hover {
+      background-color: #0f5bb5;
+      transform: translateY(-3px);
+    }
+    footer {
+      background-color: #3e2723;
+      color: white;
+      padding: 12px;
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="main-title">مسرحية كفر الغلابة</div>
+  <p>عرض مسرحي جديد بروح الكوميديا والدراما 🎭</p>
+</header>
+
+<div class="container">
+
+  <!-- الصور -->
+  <div class="gallery">
+    <img src="https://i.ibb.co/3yWDwPRr/Poster2025.jpg" alt="بوستر العرض الرسمي لمسرحية كفر الغلابة">
+    <img src="https://i.ibb.co/ZphVwBLN/team-group.jpg" alt="تيم العمل">
+    <img src="https://i.ibb.co/G31Q7VBs/actors-selfie.jpg" alt="سيلفي مع الفريق">
+    <img src="https://i.ibb.co/k2gN6Ndq/scene1.jpg" alt="صوره من التمثيل">
+    <img src="https://i.ibb.co/MDc709nG/scene2.jpg" alt="كلمه هامه من المخرج">
+    <img src="https://i.ibb.co/V0B5pw6d/scene3.jpg" alt="من كواليس المسرحيه">
+    <img src="https://i.ibb.co/B2sQYgJF/backstage.jpg" alt="مسرحيه كفر الغلابه">
+    
+  </div>
+
+  <!-- تفاصيل التذاكر -->
+  <div class="ticket-info">
+    <h2>تفاصيل العرض</h2>
+    <p><strong>📍 المكان:</strong> مسرح الحياة، وسط البلد</p>
+    <p><strong>🗓 التاريخ:</strong> الإثنين 18 أغسطس 2025</p>
+    <p><strong>🕗 الساعة:</strong> 8:00 مساءً (الدخول من 7:30)</p>
+    <p><strong>🎫 سعر التذكرة:</strong> 75 جنيه</p>
+    <p><strong>كلمة السر:</strong> "صح النوم"</p>
+    
+    <a class="btn btn-whatsapp" href="https://wa.me/201127694175?text=😍❤️مرحباً، أود حجز تذاكر مسرحية كفر الغلابة" target="_blank">📲 احجز عبر واتساب</a>
+    <a class="btn btn-facebook" href="https://www.facebook.com/blakstedgcast?mibextid=ZbWKwL" target="_blank">📘 صفحة فيسبوك</a>
+  </div>
+
+</div>
+
+<footer>
+  &copy; 2025 فريق بلاك ستيدج المسرحي
+</footer>
+
+</body>
+</html>
